@@ -8,6 +8,18 @@
 
 ## Kicad circuit diagram
 
+<img width="1562" height="1600" alt="b14e4d13-aaf0-4910-a4fa-5d0ee24be477" src="https://github.com/user-attachments/assets/3e9f343c-e992-47b3-a502-9ef04576709c" />
+
+
+
 ## PCB 3D view
 
+
+<img width="1078" height="1600" alt="51a397ec-3d4d-4e59-91a3-e6c56697bab1" src="https://github.com/user-attachments/assets/73649464-ea8c-4cb5-927e-31ce4c9d6073" />
+
+
+
 ## result
+
+
+<img width="1392" height="1427" alt="753ca6ff-0788-4025-a4a9-e4f2f1cbe074" src="https://github.com/user-attachments/assets/166b6708-e6ef-4a1f-b3ba-a180a895eb52" />
