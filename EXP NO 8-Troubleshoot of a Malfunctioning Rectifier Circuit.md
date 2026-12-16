@@ -10,4 +10,11 @@
 
 ## attach graph sheet
 
+
+<img width="857" height="1467" alt="18592482-2e2f-4a57-a3ac-b3dbff935e14" src="https://github.com/user-attachments/assets/2c7fa27e-4f17-45ed-9ccf-d7f1b8356678" />
+
 ## result
+
+
+
+<img width="807" height="1600" alt="ec8b10e9-ce1b-481f-b52e-06c675277808" src="https://github.com/user-attachments/assets/40edc793-26ff-4f30-bbff-c6d3d2a66aff" />
