@@ -21,15 +21,27 @@
 
 ## LT spice circuit diagram
 
-<img width="681" height="1437" alt="5fed9568-c465-41d4-844c-0d6e1d4d8a5b" src="https://github.com/user-attachments/assets/dc72b58b-e792-4270-96ed-f32f1fc80f7d" />
+<img width="1600" height="1428" alt="3975dd38-467c-47c3-a3b9-af115439ad39" src="https://github.com/user-attachments/assets/e2a71944-819f-4c9a-b055-adfaad5378b9" />
 
 ## LT spice output graph
-<img width="588" height="1478" alt="84a3d4c9-04e6-4056-9408-256084a433b9" src="https://github.com/user-attachments/assets/443aee66-9c2f-4ece-8591-ef7452c33230" />
+<img width="506" height="1353" alt="235b4d07-45c5-404a-b26e-a5e8869925b9" src="https://github.com/user-attachments/assets/b34c5e3f-0445-4097-a8ea-0c80cb07f237" />
+
 
 ## Tabulation
 
+
+<img width="1600" height="329" alt="18685209-cde8-41ed-b9cc-7aff9db30caf" src="https://github.com/user-attachments/assets/68990f08-4327-40ef-8472-cf8a4b09283b" />
+
+
+
 ## calculation
-<img width="909" height="1420" alt="dcbe1743-44d6-4121-957c-64be4c80b460" src="https://github.com/user-attachments/assets/78a00abf-580e-47c1-8fc1-cfe0ad68ef30" />
+
+<img width="987" height="1349" alt="786cb3e4-3509-4c77-ab2e-9951007a1fa3" src="https://github.com/user-attachments/assets/beecce85-10b9-4933-b3cb-211af286c5fc" />
+
 
 ## result
-<img width="1035" height="1600" alt="ecefa289-72c3-4066-bbd5-a57f775ebce7" src="https://github.com/user-attachments/assets/5da600d0-0c35-472f-bc62-233ea23520c2" />
+
+
+
+
+<img width="1600" height="816" alt="2e20d11f-c74d-40e0-a719-fd146afbee7a" src="https://github.com/user-attachments/assets/0b5529c3-2365-4c3d-b1c2-acf047c012fb" />
