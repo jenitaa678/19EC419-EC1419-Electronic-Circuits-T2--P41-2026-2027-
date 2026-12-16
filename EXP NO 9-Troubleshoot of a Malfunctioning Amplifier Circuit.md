@@ -11,4 +11,9 @@
 
 ## attach semilog graph
 
+<img width="867" height="1483" alt="08f7ca1a-c00e-4694-b82a-2dc17bb9c55e" src="https://github.com/user-attachments/assets/ca068225-2e05-456c-86ef-4d0b007e78d4" />
+
 ## result
+
+
+<img width="764" height="1324" alt="b160a24e-f65c-4c9c-9e04-c21d2651bb2f" src="https://github.com/user-attachments/assets/a9b6dd26-808d-4522-9c90-2968bbcc3aa4" />
