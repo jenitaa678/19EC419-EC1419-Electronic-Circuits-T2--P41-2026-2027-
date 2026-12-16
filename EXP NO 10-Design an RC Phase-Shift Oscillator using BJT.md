@@ -10,8 +10,16 @@
 
 ## tabulation
 
+<img width="305" height="1407" alt="e75c6592-dd10-4bc6-ba69-6fd92e739ad3" src="https://github.com/user-attachments/assets/cc3550cc-d07c-4520-bcb7-5a335433efef" />
+
 ## output graph sheet
+
+<img width="760" height="1600" alt="d3c77647-ef11-4ce4-846c-a384e645d743" src="https://github.com/user-attachments/assets/6ef92b23-c5a1-4614-9d9f-2401cc28efb4" />
 
 ## calculation
 
+<img width="1161" height="1600" alt="3d73b097-dee7-4749-8148-37d5cbee3f56" src="https://github.com/user-attachments/assets/1b5b8bbe-acce-4022-aea6-dc8c8f426743" />
+
 ## result
+
+<img width="1277" height="1312" alt="5d6c92fb-d3a1-48cb-ba31-7c664c83d581" src="https://github.com/user-attachments/assets/8ea359d0-4259-460f-9324-5443f918bb65" />
